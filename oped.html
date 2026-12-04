@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Duluth got federal money for its downtown library. Then it rewrote what the money is for. — Save the Downtown Library</title>
+<meta name="description" content="Op-ed by Michael &quot;Bernie&quot; Bernstein: the federal money secured for Duluth's downtown library is now paying to plan a regional library district. With the city's own records linked." />
+<meta name="robots" content="index,follow" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,500&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f2236;
+    --ink-soft: #223852;
+    --ink-faint: #4a6280;
+    --paper: #f5ede0;
+    --paper-warm: #ebe0cd;
+    --paper-deep: #dfd1b6;
+    --amber: #b98236;
+    --amber-deep: #8c5c1f;
+    --brick: #8c2a2a;
+    --line: rgba(15, 34, 54, 0.18);
+    --line-soft: rgba(15, 34, 54, 0.08);
+    --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+    --sans: "Figtree", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    background-image:
+      radial-gradient(circle at 15% 10%, rgba(185, 130, 54, 0.08), transparent 40%),
+      radial-gradient(circle at 85% 85%, rgba(140, 42, 42, 0.06), transparent 40%);
+  }
+
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  .masthead {
+    border-bottom: 1px solid var(--line);
+    padding: 22px 0;
+  }
+  .masthead-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .logo {
+    font-family: var(--serif);
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--ink);
+    text-decoration: none;
+    font-variation-settings: "opsz" 36;
+  }
+  .logo em { font-style: italic; font-weight: 400; color: var(--amber-deep); }
+  .back-link {
+    font-family: var(--sans);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 2px;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  .back-link:hover { color: var(--amber-deep); border-bottom-color: var(--amber-deep); }
+
+  .page-head {
+    padding: 72px 0 32px;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .page-label {
+    font-family: var(--sans);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--amber-deep);
+    margin-bottom: 22px;
+  }
+  .page-head h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(40px, 6vw, 64px);
+    line-height: 1.02;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    margin-bottom: 20px;
+    font-variation-settings: "opsz" 144;
+  }
+  .page-head h1 em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--amber-deep);
+  }
+  .page-count {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: clamp(18px, 2vw, 22px);
+    color: var(--ink-soft);
+    font-variation-settings: "opsz" 36;
+  }
+  .page-count strong {
+    font-style: normal;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .signers-list {
+    padding: 12px 0 20px;
+    list-style: none;
+  }
+  .signer {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line-soft);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    opacity: 0;
+    transform: translateY(6px);
+    animation: fadeInUp 0.45s forwards;
+  }
+  .signer .name {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(20px, 2.4vw, 24px);
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    font-variation-settings: "opsz" 72;
+  }
+  .signer .when {
+    font-family: var(--sans);
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+  }
+
+  @keyframes fadeInUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .status {
+    padding: 80px 0;
+    text-align: center;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 19px;
+    color: var(--ink-faint);
+    font-variation-settings: "opsz" 36;
+  }
+  .status.error { color: var(--brick); }
+
+  .load-more-wrap {
+    text-align: center;
+    padding: 20px 0 60px;
+  }
+  .load-more {
+    display: inline-block;
+    padding: 12px 22px;
+    background: transparent;
+    color: var(--amber-deep);
+    border: 1px solid var(--amber-deep);
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+  }
+  .load-more:hover {
+    background: var(--amber-deep);
+    color: var(--paper);
+  }
+
+  .empty {
+    padding: 80px 0;
+    text-align: center;
+  }
+  .empty h2 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(28px, 3.5vw, 36px);
+    color: var(--ink);
+    margin-bottom: 14px;
+    font-variation-settings: "opsz" 72;
+  }
+  .empty h2 em { font-style: italic; color: var(--amber-deep); }
+  .empty p {
+    color: var(--ink-soft);
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 480px;
+    margin: 0 auto 28px;
+  }
+  .empty a.btn-amber {
+    display: inline-block;
+    background: var(--amber-deep);
+    color: var(--paper);
+    padding: 14px 26px;
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .empty a.btn-amber:hover { background: var(--ink); }
+
+  footer.page-foot {
+    border-top: 1px solid var(--line);
+    padding: 36px 0;
+    margin-top: 60px;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--ink-faint);
+    line-height: 1.6;
+  }
+  footer.page-foot a { color: var(--amber-deep); text-decoration: none; }
+  footer.page-foot a:hover { color: var(--ink); }
+
+  .article { max-width: 700px; margin: 0 auto; padding: 8px 0 64px; }
+  .article .dek { font-family: var(--serif); font-size: 21px; line-height: 1.45; color: var(--ink-soft); margin: 18px 0 14px; }
+  .article .byline { font-size: 14px; color: var(--ink-faint); letter-spacing: .02em; padding-bottom: 22px; border-bottom: 1px solid var(--line); margin-bottom: 30px; }
+  .article .byline strong { color: var(--ink); font-weight: 600; }
+  .article-body { font-family: var(--serif); font-size: 19px; line-height: 1.6; color: var(--ink); font-variation-settings: "opsz" 24; }
+  .article-body p { margin: 0 0 1.05em; }
+  .article-body h2 { font-family: var(--serif); font-weight: 600; font-size: 26px; line-height: 1.2; margin: 1.7em 0 .6em; letter-spacing: -.01em; }
+  .article-body a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--amber); }
+  .article-body a:hover { color: var(--amber-deep); }
+  .article-body ol { margin: 0 0 1.2em 1.3em; }
+  .article-body li { margin-bottom: .55em; }
+  .docs-box { margin: 40px 0 0; padding: 22px 24px; background: var(--paper-warm); border-left: 3px solid var(--amber); font-size: 15px; line-height: 1.55; }
+  .docs-box h3 { font-family: var(--serif); font-size: 19px; margin-bottom: 10px; }
+  .docs-box ul { margin-left: 1.1em; }
+  .docs-box a { color: var(--ink); border-bottom: 1px solid var(--amber); text-decoration: none; }
+  .tagline { font-style: italic; color: var(--ink-soft); margin-top: 28px; font-size: 16px; }
+  .cta { display:inline-block; margin-top: 26px; background: var(--ink); color: #fff; padding: 12px 20px; text-decoration:none; font-weight:600; font-size:15px; }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="container masthead-inner">
+    <a class="logo" href="/">Save <em>the</em> Downtown Library</a>
+    <a class="back-link" href="/">← Back to the main site</a>
+  </div>
+</header>
+
+<div class="container">
+  <article class="article">
+    <div class="page-head" style="padding-bottom:0">
+      <div class="page-label">Op-ed · December 4, 2026</div>
+      <h1>Duluth got federal money for its downtown library. <em>Then it rewrote what the money is for.</em></h1>
+    </div>
+    <p class="dek">The city's own records show more than a year of work toward a regional library district and a serious look at moving the Main Library to Rice Lake Road. The mayor promises a downtown "presence." That isn't a main library.</p>
+    <div class="byline">By <strong>Michael "Bernie" Bernstein</strong></div>
+    <div class="article-body">
+<p>The News Tribune <a href="https://www.duluthnewstribune.com/news/local/duluth-to-again-study-library-future" target="_blank" rel="noopener">reported Dec. 4</a> that Duluth will study the future of its library system again. Erik Birkeland, the city's director of property, parks and libraries, told the Library Board the city is "open-minded" about what the study will find. Mayor Roger Reinert said that "even in a regional system, you're going to have a downtown library presence," and, as the News Tribune paraphrased him, that the study will help guide whether that downtown presence stays put, renovates or moves elsewhere downtown.</p>
+<p>No one has said what that regional system would be. Duluth already belongs to one: the <a href="https://www.legacy.mn.gov/node/10035477" target="_blank" rel="noopener">Arrowhead Library System</a>, which lets residents across seven northeastern Minnesota counties use any member library. What the city has been exploring is something new, a library district shared with neighboring cities, which would split the cost and could have its own power to tax.</p>
+<p>The city's own records describe something more specific: more than a year of work toward a regional library district, and a serious look at moving the Main Library to a medical office building on Rice Lake Road. The director who led that work has since left the job, and the mayor says the Rice Lake Road site is off the table. But he has promised a downtown library "presence," not the Main Library, and the News Tribune reports that a regional system would also mean building a library closer to neighboring cities. The Main Library should stay downtown. The mayor should say so plainly, and the council should write it into the study's scope of work before a consultant is hired, so the study weighs where downtown it goes, not whether.</p>
+<h2>A decade of plans for downtown</h2>
+<p>The city has studied this building for more than a decade. In <a href="https://duluthmn.gov/media/14401/appendix-b.pdf" target="_blank" rel="noopener">2015</a>, the architecture firm MSR weighed options ranging from a $15 million fix to meet building codes to a $34.7 million new library on the current block. It recommended building new, about 75,000 square feet, and 63 of 100 public comments agreed. In <a href="https://duluthmn.gov/media/14402/appendix-c.pdf" target="_blank" rel="noopener">2016</a>, the firm TKDA designed a renovation of the existing building for under $20 million. A <a href="https://duluthmn.gov/media/14403/appendix-d.pdf" target="_blank" rel="noopener">2020 design report</a> put a fuller renovation at about $28 million. In <a href="https://duluthmn.gov/media/14404/appendix-e.pdf" target="_blank" rel="noopener">2022</a>, the firm Gensler studied sharing the building with other agencies. In 2023, MSR came back, with LHB, for a year of surveys, open houses and focus groups, <a href="https://duluthmn.gov/web-subscriptions/View-press-release/?prid=7286" target="_blank" rel="noopener">half of it paid for by the Library Foundation</a>. Every one of those studies kept the Main Library downtown.</p>
+<p>In 2023, the Larson administration proposed a <a href="https://www.startribune.com/duluth-proposes-new-72-million-downtown-library-if-it-gets-federal-and-state-help/600302959" target="_blank" rel="noopener">$72 million building</a> on the current block, shared with the Workforce Center and city outreach services, and asked the state for half. That year, Sens. Amy Klobuchar and Tina Smith <a href="https://www.smith.senate.gov/wp-content/uploads/2023/04/THUD_Smith_CDS_Disclosure_23.pdf" target="_blank" rel="noopener">requested a $1.75 million federal earmark</a> to "convert the Duluth Downtown Library into a regional community center." The request said the building was "poorly designed for the needs of today's patrons."</p>
+<p>In January 2024, his first month in office, Mayor Reinert set the downtown plan aside to "reconceptualize" it. The earmark is now paying for the new study.</p>
+<h2>What the city told its neighbors</h2>
+<p>In summer 2025, Duluth asked its neighbors to help plan a new regional library system. Jim Filby Williams, then the city's director of property, parks and libraries, sent draft plans to Hermantown in June and to Hermantown and Proctor in August. A resident obtained them through a records request to the City of Hermantown. (<a href="/docs/regional-library-records-2025-highlighted.pdf" target="_blank" rel="noopener">Read the highlighted records</a>.)</p>
+<p>His August memo invited neighboring cities to study "a new, collaboratively funded, regional library service that would be fundamentally reimagined to meet the needs of all participating communities, not just Duluth."</p>
+<p>The draft grant narrative described "a new regional library for a new regional library services district," with "one or more branch libraries as well as a main library." The scope included "siting and partially designing a new facility" and working out how a district "with its own taxing authority" could be created.</p>
+<p>The draft scopes of work from June went further. The service area "may be as small as two municipalities in one county and as large as a dozen municipalities in three counties," it said, and "the project partners will examine one main library and up to six branch libraries." Among the legal options it listed were creating a new special taxing district and having participating cities withdraw from the Arrowhead Library System.</p>
+<p>On Aug. 11, Filby Williams asked Proctor's Jessica Rich to help "open the door to discussion of a regional library services district" with Cloquet; Cloquet says it had no communications with Duluth on the subject. Rice Lake joined the talks on Aug. 18. By September, the Library Board's minutes recorded that <a href="https://duluthmn.gov/media/websubscriptions/177/20251008-177-18672.pdf" target="_blank" rel="noopener">Duluth, Proctor, Hermantown and Rice Lake had committed to studying a regional library.</a></p>
+<h2>Arrowpointe</h2>
+<p>Three months later, in December 2025, library staff toured the Arrowpointe Building at 4316 Rice Lake Road. Library manager Carla Powers <a href="https://www.duluthnewstribune.com/news/local/duluth-explores-options-for-new-public-library" target="_blank" rel="noopener">told councilors</a> the city was vetting "potentially relocating the main library to leased space" there, with a new downtown branch in leased space yet to be found.</p>
+<p>This was not idle exploration. The city commissioned MSR, the architecture firm behind its 2015 and 2023 library plans, for a <a href="/docs/arrowpointe-feasibility-study-2026-03-16.pdf" target="_blank" rel="noopener">feasibility study dated March 16, 2026</a>. The city never made it public. It laid out two floor plans that fit the full space program drawn up for the 2023 downtown library, nearly 65,000 square feet, onto the building's second floor. It said the downtown library should give way to a 12,000-square-foot branch, about one-sixth of the 75,000 square feet the 2015 study recommended. It found that shelving taller than 42 inches would need floor and foundation reinforcement, possible only in parts of the building, or the collection would have to shrink. The nearest bus stop is a 15-minute walk. The study estimated no costs, and the city hasn't said what the study itself cost. The mayor now says Arrowpointe is off the table because the building has new tenants, not because of anything the study found.</p>
+<h2>What the council was told</h2>
+<p>The council didn't vote on any of it until Aug. 24, 2026, when it accepted the HUD grant. The <a href="/docs/26-0731R-cover-memo.pdf" target="_blank" rel="noopener">memo to the council</a> said about $400,000 would pay for planning and the remaining $1.05 million "would be available for implementation of recommendations." The News Tribune's Dec. 4 story repeated it.</p>
+<p>The <a href="/docs/26-0731R-exhibit-a-hud-grant-agreement.pdf" target="_blank" rel="noopener">grant agreement</a> the city signed with the U.S. Department of Housing and Urban Development is narrower. It lists only four uses for the $1.45 million: exploring opportunities, preliminary designs, feasibility assessments and community engagement, all "pertaining to the establishment of a new regional library services district." It says no grant money will be used to buy property, and the project includes no construction. Whatever "implementation" meant, it can't mean building anything. The project, it says, "may or may not lead to actual facility construction." Even the memo to the council said the money does "not obligate the City to future action, such as alterations to or construction of facilities."</p>
+<p>The agreement also tells HUD that "other potential alternatives have been thoroughly examined and rejected through prior planning processes extending back to 2014." Every one of those processes kept the Main Library downtown.</p>
+<h2>What the neighbors should pay</h2>
+<p>The mayor's case for a regional system rests on his estimate that about a quarter of cardholders live outside Duluth. The library's 2025 annual report, which the Library Board <a href="/docs/library-board-minutes-2026-04-07.pdf" target="_blank" rel="noopener">approved in April</a>, says 80% are Duluth residents; the data in the city's planning packet puts non-residents at 23%. Either way, neighbors do use the library. Thirty-one percent of Hermantown households and 33% of Proctor households have a card, compared with 43% of Duluth households. Hermantown, Proctor and Rice Lake have no libraries of their own. It's reasonable to ask them to help pay.</p>
+<p>But the math cuts both ways. Duluth spends about $60 per resident on its library. If Hermantown, Proctor and Rice Lake, with about 17,500 residents combined, paid the same, they would add about $1 million a year. For Duluth, that won't go far toward a new main library and more branches. For the neighbors, it's a big ask: about 7% on top of their <a href="https://www.lrl.mn.gov/docs/2026/other/260412.pdf" target="_blank" rel="noopener">combined city property tax levies</a>, and about 13% for Rice Lake.</p>
+<p>Grand Rapids shows how hard that ask is. About <a href="https://mccmeetingspublic.blob.core.usgovcloudapi.net/grapidsmn-meet-dd4e6d4f5693423e82bb36fc94755fbf/ITEM-Attachment-001-06836ad4d09c44bfb1e1a7139f000901.pdf" target="_blank" rel="noopener">65% of the cardholders</a> at its library live outside the city, yet the city <a href="https://www.kaxe.org/local-news/2025-06-17/itasca-county-still-exploring-options-for-grand-rapids-library-funding" target="_blank" rel="noopener">pays 84% of the cost</a>, about $830,000 a year. In 2025 it asked Itasca County to split the cost evenly, modeled on the agreement between Grand Marais and Cook County. The county <a href="https://www.kaxe.org/local-news/2026-06-26/grand-rapids-area-library-receives-30k-anonymous-matching-donation" target="_blank" rel="noopener">added $50,000</a>, bringing its share to about $178,000, and the library <a href="https://www.kaxe.org/local-news/2025-11-24/grand-rapids-area-library-hours-changes" target="_blank" rel="noopener">now opens three days a week</a>. Duluth's neighbors are a far smaller share of its users. <a href="https://www.revisor.mn.gov/statutes/cite/134.12" target="_blank" rel="noopener">Minnesota law</a> already lets a city without a library contract with one that has it, so Duluth doesn't need a new taxing district to ask.</p>
+<p>Where regional systems work, the main library stays downtown. <a href="https://griver.org/about" target="_blank" rel="noopener">St. Cloud</a> rebuilt its downtown library in 2008 as the headquarters of the Great River Regional Library. <a href="https://www.mprnews.org/story/2026/04/21/moorhead-new-40-million-public-library-downtown-revitalization" target="_blank" rel="noopener">Moorhead</a>, part of the Lake Agassiz Regional Library system, opened a new $40 million downtown library and community center this year. <a href="https://siouxlandlib.org/about/history" target="_blank" rel="noopener">Sioux Falls</a> has run a joint city-county system since 1995, anchored by its downtown library, with the county paying a minority share.</p>
+<h2>Why downtown</h2>
+<p>The mayor told the News Tribune that "a library is a critical component of that neighborhood environment that people want." He is right. Downtown is where Duluth's bus lines meet, and it's where people without cars can reach the library. The 2023 earmark request for the library made the point: "30% of the Hillside neighborhood and 40% of the Lincoln Park neighborhood don't have access to a car." Families from all over the city bring their kids there. A library at the edge of town, or a storefront branch, does not serve them the same way.</p>
+<p>The city's own <a href="https://duluthmn.gov/media/j3cavmdc/downtown-development-strategy.pdf" target="_blank" rel="noopener">downtown development strategy</a>, released in May, says the lack of a clear direction on the library has meant a "lack of focus on investments in this area of downtown."</p>
+<h2>No money for the building</h2>
+<p>While the city studies a regional system, it isn't keeping up the 46-year-old building it has. The city's <a href="/docs/2027-2031-capital-improvement-plan.pdf" target="_blank" rel="noopener">2027–2031 capital plan</a>, its five-year list of building repairs, has a section titled "City Center West/City Hall/Library." That section spends $1.7 million: $750,000 on City Hall bathrooms, $300,000 on landscaping at Priley Circle, $150,000 on City Hall security and $500,000 on a parking lot. It spends nothing on the library, even though the city's own consultants have documented that its roof, walls and heating and cooling systems need replacing.</p>
+<p>The state hasn't helped either, but the city stopped asking. In 2023, Duluth <a href="https://www.lrl.mn.gov/docs/2023/mandated/231279/Vol.%202.pdf" target="_blank" rel="noopener">requested $37 million</a> in state bonding for the library project and $6.7 million for the Lakewood water treatment plant. In January 2024, the new administration <a href="https://www.northernnewsnow.com/2024/01/23/duluth-city-council-passes-2024-legislative-priorities-including-library-funding/" target="_blank" rel="noopener">cut the library request</a> to about $500,000 for planning, and no bonding bill passed that year. The city kept asking for the water plant, and this year the Legislature <a href="https://duluthmn.gov/web-subscriptions/View-press-release/?prid=8406" target="_blank" rel="noopener">gave it $4.3 million</a>.</p>
+<p>The city's 2027 legislative priorities, before the City Council on Dec. 7, leave the library out. That is defensible in a small bonding year, with the Lift Bridge and state aid at stake. But one of those priorities asks the state to recognize "the regional service responsibilities of cities such as Duluth," and the downtown library is the clearest example the city has. The deadline that matters comes next June, when requests for the 2028 bonding bill are due.</p>
+<p>Every year spent studying is another year of deferred maintenance, and a neglected building makes the case for leaving it easier to argue.</p>
+<h2>It's a lot of money. Cities Duluth's size have found it.</h2>
+<p>In 2016, the city's consultants designed a renovation of the existing building for under $20 million. In 2020, a fuller one came to about $28 million. In 2015 and 2023, renovating was estimated at 80% to 90% of the cost of building new ($60 million against $72 million in 2023), though the 2023 building would have been larger and shared with other services. No one has published a current number for any option.</p>
+<p>Ames, Lawrence, Eau Claire and Appleton renovated or rebuilt their downtown libraries in the past dozen years for roughly $20 million to $40 million in today's dollars, mostly with local bonds and private gifts, not state grants. Closer to home, <a href="https://content.govdelivery.com/accounts/MNSTLOUIS/bulletins/3ed6b4c" target="_blank" rel="noopener">St. Louis County is borrowing $16.5 million</a> to replace the Depot's failing systems across the street, and the Armory's restoration drew a $5 million gift from a single donor. None of that is easy, and it would mean borrowing and a serious fundraising campaign. But it can be done, with state bonding and library construction grants on top.</p>
+<h2>What the council should do</h2>
+<p>The study's request for proposals isn't expected until early 2027. The council has time to act first:</p>
+<ol>
+<li>Release the planning documents shared with neighboring cities, and say what the Arrowpointe study cost.</li>
+<li>Commit to a public hearing before any vote on a library taxing district or on leaving the Arrowhead Library System, and require a council vote before the Main Library moves permanently out of downtown.</li>
+<li>Explain why the council was told $1.05 million was for implementation when the signed HUD agreement limits the money to planning.</li>
+<li>Have the Library Board review, and the council approve, the study's scope, consultant and timeline in public meetings.</li>
+<li>Spend the study money on current, independent cost estimates for renovating or rebuilding on the current block.</li>
+<li>File a state bonding request for the library by the June 2027 deadline.</li>
+<li>Set a date for a decision.</li>
+</ol>
+<p>A downtown "presence" is not a main library. Put it in writing: the Main Library stays downtown.</p>
+      <p class="tagline">Michael "Bernie" Bernstein lives in Duluth's Chester Park neighborhood and runs savethedowntownlibrary.org.</p>
+      <div class="docs-box">
+        <h3>The documents</h3>
+        <ul>
+          <li><a href="/docs/arrowpointe-feasibility-study-2026-03-16.pdf" target="_blank" rel="noopener">MSR Arrowpointe feasibility study, March 16, 2026</a> (PDF, 19 pages)</li>
+          <li><a href="/docs/regional-library-records-2025-highlighted.pdf" target="_blank" rel="noopener">Regional library planning records, June–August 2025, with quoted passages highlighted</a> (PDF, from the City of Hermantown's response to a records request)</li>
+          <li><a href="/docs/26-0731R-exhibit-a-hud-grant-agreement.pdf" target="_blank" rel="noopener">HUD grant agreement</a> · <a href="/docs/26-0731R-cover-memo.pdf" target="_blank" rel="noopener">Cover memo to the council</a> · <a href="/docs/26-0731R-resolution.pdf" target="_blank" rel="noopener">Resolution 26-0731R</a></li>
+          <li><a href="/docs/2027-2031-capital-improvement-plan.pdf" target="_blank" rel="noopener">City of Duluth 2027–2031 Capital Improvement Plan</a></li>
+          <li><a href="/docs/library-board-minutes-2026-04-07.pdf" target="_blank" rel="noopener">Library Board minutes, April 7, 2026</a></li>
+        </ul>
+      </div>
+      <a class="cta" href="/#petition">Sign the petition to keep the Main Library downtown →</a>
+    </div>
+  </article>
+</div>
+
+<footer class="page-foot">
+  <div class="container">
+    Save the Downtown Library is a citizen-run site. Tips, corrections or documents: <a href="mailto:contact@savethedowntownlibrary.org">contact@savethedowntownlibrary.org</a>. <a href="/">Back to the main site</a>.
+  </div>
+</footer>
+</body>
+</html>
